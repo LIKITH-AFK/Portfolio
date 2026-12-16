@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "name": "Likith Sai Ram Guri",
+    "shortName": "Likith.dev",
+    "role": "Java Full Stack Developer",
+    "badge": "B.Tech ECE 2025 · Open to Software Engineering Roles",
+    "summary": "Java Full Stack Developer with a B.Tech in Electronics and Communication Engineering (2025), skilled in building scalable web applications using Java, Spring Boot, React and MySQL. Experienced in designing RESTful APIs, implementing JWT authentication and role-based access, and working with relational databases. Passionate about writing clean, maintainable code and eager to contribute to a collaborative engineering team.",
+    "contact": {
+      "phone": "+91 6300937258",
+      "email": "likithsairam15@gmail.com",
+      "linkedin": "https://www.linkedin.com/in/gurilikithsairam/",
+      "github": "https://github.com/LIKITH-AFK",
+      "githubUsername": "LIKITH-AFK"
+    },
+    "highlights": [
+      { "label": "Primary Stack", "value": "Java · SpringBoot · React.js" },
+      { "label": "Databases", "value": "MySQL · Supabase (PostgreSQL)" },
+      { "label": "B.Tech CGPA", "value": "7.97 / 10" },
+      { "label": "Focus", "value": "REST APIs · JWT · Role-Based Access" }
+    ]
+  },
+  "skillGroups": [
+    {
+      "id": "languages",
+      "title": "Programming Languages",
+      "description": "Core object-oriented and modern web scripting languages.",
+      "items": ["Java", "JavaScript (ES6+)", "SpringBoot"]
+    },
+    {
+      "id": "frontend",
+      "title": "Front-end Technologies",
+      "description": "Semantic markup, responsive layouts, and component-driven UIs.",
+      "items": ["HTML5", "CSS3", "React.js", "Responsive Web Design"]
+    },
+    {
+      "id": "backend",
+      "title": "Backend & API's",
+      "description": "RESTful services, asynchronous data fetching, and JSON contracts.",
+      "items": ["SpringBoot", "REST API Integration", "JSON", "Fetch API", "Async/Await"]
+    },
+    {
+      "id": "database",
+      "title": "Data Base",
+      "description": "Relational schema design, queries, and row-level access policies.",
+      "items": ["MySQL", "Supabase(PostgreSQL)"]
+    },
+    {
+      "id": "tools",
+      "title": "Web Tools",
+      "description": "Version control, IDE tooling, and cloud deployment workflows.",
+      "items": ["GitHub", "Eclipse", "VS code", "Git", "Vercel"]
+    },
+    {
+      "id": "concepts",
+      "title": "Concepts",
+      "description": "Foundational software engineering principles in Java.",
+      "items": ["OOP", "Collections Framework", "Exception Handling", "File Handling", "Interfaces"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "cartflow",
+      "title": "CartFlow",
+      "subtitle": "Full-Stack E-Commerce Application",
+      "category": "Full-Stack",
+      "featured": true,
+      "tech": ["React.js", "Supabase(PostgreSQL)", "Google OAuth", "Vercel"],
+      "repoKeyword": "cartflow",
+      "liveUrl": "https://cart-flow-react-e-commerce.vercel.app",
+      "repoUrl": "https://github.com/LIKITH-AFK/CartFlow-React-E-Commerce",
+      "linkLabel": "Live Demo",
+      "highlights": [
+        "Built a full-stack e-commerce platform with a customer storefront and admin dashboard, deployed on Vercel.",
+        "Designed a PostgreSQL schema with 10 relational tables and Row Level Security for role-based access control.",
+        "Implemented authentication (email/password, Google OAuth) and an atomic checkout function that validates stock and prevents negative inventory.",
+        "Added admin product CRUD, image uploads, order management, and server-side search, filtering and pagination."
+      ],
+      "architecture": "React.js client + Supabase PostgreSQL (10 tables, RLS) + Google OAuth + Vercel deployment"
+    },
+    {
+      "id": "careerconnect",
+      "title": "CareerConnect",
+      "subtitle": "LinkedIn Inspired Job Finder",
+      "category": "Frontend & API",
+      "featured": true,
+      "tech": ["HTML5", "CSS3", "JavaScript (ES6+)", "REST API Integration", "Fetch API", "Async/Await", "JSON"],
+      "repoKeyword": "career_connect",
+      "liveUrl": "https://likith-afk.github.io/Career_Connect/",
+      "repoUrl": "https://github.com/LIKITH-AFK/Career_Connect",
+      "linkLabel": "Live Demo",
+      "highlights": [
+        "Developed a responsive job portal with user authentication, job search/filtering, job details, saved jobs, online applications, and application tracking.",
+        "Integrated REST APIs using Fetch API and async/await with JSON Server to implement CRUD operations for users, jobs, applications, companies, and saved jobs.",
+        "Implemented job seeker/employer workflows, form validation, DOM manipulation, localStorage session management, and responsive UI using CSS Grid, Flexbox, and media queries."
+      ],
+      "architecture": "Semantic HTML5 + CSS3 Grid/Flexbox + ES6+ Fetch/Async-Await + JSON Server REST API"
+    },
+    {
+      "id": "ecommerce-java",
+      "title": "E-Commerce Shopping Cart System",
+      "subtitle": "Modular Console Application in Core Java",
+      "category": "Java Backend",
+      "featured": true,
+      "tech": ["Java", "OOP", "Collections Framework", "Interfaces", "Exception Handling", "File Handling"],
+      "repoKeyword": "java_backend",
+      "liveUrl": "https://github.com/LIKITH-AFK/Java_BackEnd/tree/master/com.java/src/com/Project",
+      "repoUrl": "https://github.com/LIKITH-AFK/Java_BackEnd/tree/master/com.java/src/com/Project",
+      "linkLabel": "Java_BackEnd/com.java/src/com/Project",
+      "highlights": [
+        "Developing a menu-driven console-based E-Commerce Shopping Cart System.",
+        "Implementing user authentication, product management, product search, category filtering, and shopping cart operations.",
+        "Applying OOP concepts, Collections Framework, interfaces, exception handling, and file handling to build a modular application.",
+        "Using ArrayList and HashMap to manage users, products, cart items, and order records.",
+        "Implementing input validation, custom exceptions, stock validation, and persistent file-based data storage.",
+        "Building checkout and order-processing workflows with cart calculation, discounts, stock updates, and order history."
+      ],
+      "architecture": "Java OOP + Interfaces + ArrayList & HashMap + Custom Exceptions + Persistent File I/O"
+    },
+    {
+      "id": "matlab-iot",
+      "title": "MATLAB–AI Integration for IoT Cloud Architecture",
+      "subtitle": "Final Year Academic Group Project · Role: IoT Project Developer",
+      "category": "IoT & ML",
+      "featured": false,
+      "tech": ["IoT Sensors", "MATLAB", "Ensemble ML", "ThingSpeak Cloud"],
+      "repoKeyword": "iot",
+      "liveUrl": "",
+      "repoUrl": "",
+      "linkLabel": "Academic Group Project",
+      "highlights": [
+        "Built an IoT-based environmental monitoring system integrating multiple sensors for real-time weather data collection.",
+        "Developed machine learning models in MATLAB to predict rainfall and landslide risks.",
+        "Implemented cloud-based monitoring using ThingSpeak dashboards and automated alerts.",
+        "Achieved high prediction accuracy using ensemble ML algorithms."
+      ],
+      "architecture": "Multi-sensor Weather Telemetry -> MATLAB Ensemble ML Models -> ThingSpeak Cloud Alerts"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Technology in Electronics and Communication Engineering (ECE)",
+      "institution": "Vignan's Institute of Information Technology, Duvvada",
+      "period": "2021 - 2025",
+      "score": "CGPA: 7.97/10"
+    },
+    {
+      "degree": "Board of Intermediate in MPC",
+      "institution": "Narayana Junior College, Kurmannapalem",
+      "period": "2019 - 2021",
+      "score": "Percentage: 95%"
+    },
+    {
+      "degree": "Secondary School Certificate",
+      "institution": "Gloria English Medium School, Rajeevnagar",
+      "period": "2017 - 2018",
+      "score": "GPA: 9.7/10"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Android Developer Virtual Internship",
+      "focus": "Mobile Application Fundamentals"
+    },
+    {
+      "title": "Internship Training program on Embedded systems design using Arduino and Rasp Pi",
+      "focus": "Hardware & Embedded Systems"
+    },
+    {
+      "title": "Internship on VLSI design and verification",
+      "focus": "Digital Design & Verification"
+    }
+  ]
+}
